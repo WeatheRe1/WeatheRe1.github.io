@@ -1,0 +1,32 @@
+title: WeatheRe1
+email: your-email@example.com
+description: >-
+  Welcome to my personal homepage!
+baseurl: ""
+url: "https://weathere1.github.io"
+twitter_username: 
+github_username:  WeatheRe1
+
+# Build settings
+theme: minima
+plugins:
+  - jekyll-feed
+
+# Exclude from processing.
+exclude:
+  - .sass-cache/
+  - .jekyll-cache/
+  - gemfiles/
+  - Gemfile
+  - Gemfile.lock
+  - node_modules/
+  - vendor/bundle/
+  - vendor/cache/
+  - vendor/gems/
+  - vendor/ruby/
+
+# Custom variables
+author:
+  name: WeatheRe1
+  bio: A passionate developer exploring the world of technology
+  avatar: https://github.com/WeatheRe1.png
